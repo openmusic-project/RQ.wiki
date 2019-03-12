@@ -2,6 +2,8 @@ Download a simple example patch [here](../raw/master/docs/patches/patch-exemple-
 
 <img src="../raw/master/docs/images/screenshot-example-patch.png" width=600>
 
+Video demo: https://youtu.be/XVEllB0TtVs
+
 ## Load a CHORD-SEQ
 
 <img src="../raw/master/docs/images/workflow1.png" align=right>
@@ -64,3 +66,14 @@ You can also replace a subtree by any valid OM rhythm tree by selecting a chord 
 Edition is only available when in "Edit mode".
 
 <img src="../raw/master/docs/images/workflow4.gif">
+
+## Get the transcription out
+
+To get the final transcription as an independent **VOICE** object, use the function **get-voice**, which takes the RQ object as input, and outputs a VOICE. 
+
+**Get-voice** has an optional input to state if you want the transcription as displayed in Edition mode or in Render mode (default : Render). 
+
+Do not forget to block the RQ box before evaluating it again, otherwise you will lose your work !
+
+<img src="../raw/master/docs/images/workflow5.png">
+
