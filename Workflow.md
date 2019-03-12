@@ -34,3 +34,18 @@ Click the **Quantify** button to run the algorithm on each segment.
 Computations can take a long time when the segments are long, or when the schema is big. 
 
 See **How to make it faster**.
+
+### Select solutions
+
+Select in the **k-best** panel the transcriptions you like. 
+
+To display the right panel, tick the "Show solutions" box.
+ 
+To navigate through the solutions you can either :
+
+  * Click on the **k-best** panel, and use the arrow keys (up-down to change solutions, left-right to change segments). 
+  * Double-click a particular segment in the **chord-seq** panel or in the **editor** panel to display its transcriptions in the **k-best** panel, and double-click a transcription in this panel. 
+ 
+The chosen solution will be automatically updated in the editor view.
+
+<img src="../raw/master/docs/images/workflow3.gif">
