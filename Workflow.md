@@ -2,7 +2,7 @@ Download a simple example patch [here](../raw/master/docs/patches/patch-exemple-
 
 <img src="../raw/master/docs/images/screenshot-example-patch.png" width=600>
 
-### Load a CHORD-SEQ
+## Load a CHORD-SEQ
 
 <img src="../raw/master/docs/images/workflow1.png" align=right>
 
@@ -13,7 +13,7 @@ The input chord-seq should be monophonic. That means that the chords and notes i
 
 <img src="../raw/master/docs/images/monophonic.png">
 
-### Segmment the input
+## Segmment the input
 
 To segment the input,  you can then either :
 
@@ -27,7 +27,7 @@ The segments should not be too long (about the size of a bar), and should corres
 
 <img src="../raw/master/docs/images/workflow2.gif">
 
-### Quantify
+## Quantify
 
 Click the **Quantify** button to run the algorithm on each segment. 
 
@@ -35,7 +35,7 @@ Computations can take a long time when the segments are long, or when the schema
 
 See **How to make it faster**.
 
-### Select solutions
+## Select solutions
 
 Select in the **k-best** panel the transcriptions you like. 
 
@@ -49,3 +49,18 @@ To navigate through the solutions you can either :
 The chosen solution will be automatically updated in the editor view.
 
 <img src="../raw/master/docs/images/workflow3.gif">
+
+## Edit the transcription
+
+<img src="../raw/master/docs/images/cursormode.gif" align=right>
+
+Double clicking a chord or a group will display a list of other possible transcriptions for this chord/group. 
+You can then choose a solution from this list by double-clicking it. You can also compute more solutions by clicking **More**. 
+
+You can also replace a subtree by any valid OM rhythm tree by selecting a chord or group, press "e" and type the subtree you want. 
+
+**Be careful** of the cursor mode you are in : chord to select a single chord, group to select a sub-tree.
+
+Edition is only available when in "Edit mode".
+
+<img src="../raw/master/docs/images/workflow4.gif">
