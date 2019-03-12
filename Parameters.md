@@ -1,6 +1,6 @@
 The **Parameters** button in the RQ editor allows to edit global quantization parameters (for all segments). 
 
-<img src="../raw/master/docs/images/parameters1.png" align=right>
+<img src="../raw/master/docs/images/parameters1.png">
 
 ## Segment quantification parameters
 
