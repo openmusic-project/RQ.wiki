@@ -67,6 +67,19 @@ Edition is only available when in "Edit mode".
 
 <img src="../raw/master/docs/images/workflow4.gif">
 
+## Display parameters
+
+<img src="../raw/master/docs/images/parameters2.png" align=right>
+
+- The **Edit/Render** switch allows to display the solution in two modes : Edit mode, where the display might not be ideal, but edition of the solution is permitted, and Render mode, where the display is prettier, but edition is not permitted.
+
+- The **Color mode** option displays with a color code (red : bad, green : good) the precision of the current transcription for the selected chord or group in the editor view.
+
+- The **Show pulses** option displays in the chord-seq view the quantization grid on which onsets are aligned.
+
+- The **Show solutions** switch displays the k-best panel on the right.
+
+
 ## Get the transcription out
 
 To get the final transcription as an independent **VOICE** object, use the function **get-voice**, which takes the RQ object as input, and outputs a VOICE. 
