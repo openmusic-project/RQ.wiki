@@ -1,9 +1,10 @@
 
-**RQ** is the main class provided by this libraryclass. The RQ bow has two inputs:
+**RQ** is the main class provided by this library. The box has two inputs:
+
 * **chord-seq** : a **chord-seq** object to quantify 
 * **marks** : segmentation markers
 
-By double-clicking the box, the quantization interface is displayed. 
+By double-clicking the RQ box, the main quantization interface is displayed. 
 
 <img src="../raw/master/docs/images/quant-system-interface.png">
 
