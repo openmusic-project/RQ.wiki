@@ -13,3 +13,24 @@ The input chord-seq should be monophonic. That means that the chords and notes i
 
 <img src="../raw/master/docs/images/monophonic.png">
 
+### Segmment the input
+
+To segment the input,  you can then either :
+
+- Provide a list of segmentation marks as an input to RQ before evaluating it
+- Run an automatic segmentation algorithm by clicking the **Segmentation** button
+- Place the segmentation marks directly in the chord-seq view (either by selecting a chord and hit **S**, or with **CMD+click**)
+
+Segmentation marks can be placed anywhere, not necessarily on a chord. The "Slur" field indicates if the last note of the previous segment overlaps with the current, and if so, displays the amount of overlap (in ms).
+
+The segments should not be too long (about the size of a bar), and should correspond to constant-tempo regions for best results. Each segment will correspond to a bar in the final transcription. 
+
+<img src="../raw/master/docs/images/workflow2.gif">
+
+### Quantify
+
+Click the **Quantify** button to run the algorithm on each segment. 
+
+Computations can take a long time when the segments are long, or when the schema is big. 
+
+See **How to make it faster**.
