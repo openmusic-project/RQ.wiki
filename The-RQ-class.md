@@ -5,7 +5,7 @@
 
 By double-clicking the box, the quantization interface is displayed. 
 
-<img src="../../master/docs/images/quant-system-interface.png">
+<img src="../../docs/images/quant-system-interface.png">
 
 The interface has three views:
 * **chord-seq view** (top-left): the input ''chord-seq'' along with the segmentation marks.
